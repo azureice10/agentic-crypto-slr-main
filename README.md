@@ -55,4 +55,4 @@ python3 scripts/validate_data.py
 
 ## Authors & Recorded Roles
 
-Manuscript authors (Politeknik Siber dan Sandi Negara, Bogor, Indonesia): **Raden Budiarto Hadiprakoso** (Corresponding Author & Lead Adjudicator), **I Komang Setia Buana** (Reviewer 2), **Herman Kabetta** (Reviewer 1), and **Amirudin** (Methodological Review & Manuscript Revision). See `CITATION.cff` for citation metadata and `CHANGELOG.md` for release history.
+Manuscript authors (Politeknik Siber dan Sandi Negara, Bogor, Indonesia): **Raden Budiarto Hadiprakoso** (Corresponding Author & Lead Adjudicator), **I Komang Setia Buana** (Reviewer 2), **Herman Kabetta** (Reviewer 1), and **Amiruddin** (Methodological Review & Manuscript Revision). See `CITATION.cff` for citation metadata and `CHANGELOG.md` for release history.
