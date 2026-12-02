@@ -1,0 +1,138 @@
+{
+  "input_sha256": {
+    "raw_reviewer_1_herman_kabetta/LEMBAR_KERJA_REVIEWER_1_BATCH_E01_TIER1_50.csv": "b9634d85408c4b6f26db75bdce1390f839b746b7e1601e114f47708c6dc2822d",
+    "raw_reviewer_1_herman_kabetta/LEMBAR_KERJA_REVIEWER_1_BATCH_E02_TIER1_50.csv": "11b0b4a2dbefdd06c087da3362f5c7332031259d7aa91d7bc32b816324df42bd",
+    "raw_reviewer_1_herman_kabetta/LEMBAR_KERJA_REVIEWER_1_BATCH_E03_TIER1_50.csv": "b35e2ca87c19af9e634fbe16bfc39d633f958779189addf0ba882cd0e4ace580",
+    "raw_reviewer_1_herman_kabetta/LEMBAR_KERJA_REVIEWER_1_BATCH_E04_TIER1_62.csv": "d07e4988a823f9c07c104b35ec8c458d15660ecb15cdec446d93ad7d78ca061f",
+    "raw_reviewer_1_herman_kabetta/LEMBAR_KERJA_REVIEWER_1_BATCH_E05_PILOT_24.csv": "9977b3f0ea62a949e9bb995616201d3997650281ebdeb1426360e2eaa8c9a4ba",
+    "raw_reviewer_1_herman_kabetta/LEMBAR_KERJA_REVIEWER_1_BATCH_E06_ARXIV_50.csv": "9860c389cf2291f6284b268731ab512ac6e6a922baa0ff2e3b0e1c9e5ee475dd",
+    "raw_reviewer_1_herman_kabetta/LEMBAR_KERJA_REVIEWER_1_BATCH_E07_ARXIV_50.csv": "6e7b1940bea5316c4b1fbf2b03845ccb6dbf887c27127aa956bebe687aea8681",
+    "raw_reviewer_1_herman_kabetta/LEMBAR_KERJA_REVIEWER_1_BATCH_E08_ARXIV_50.csv": "aa1f4ec278d460615b224507883551c4c06f9c1f760e77ecbcc4b347b111a889",
+    "raw_reviewer_1_herman_kabetta/LEMBAR_KERJA_REVIEWER_1_BATCH_E09_ARXIV_56.csv": "baad3589546621712005b5dffad66c157c2cf5f00d662ac5873cab545044a8fc",
+    "raw_reviewer_2_i_komang_setia_buana/LEMBAR_KERJA_REVIEWER_2_BATCH_E01_TIER1_50.csv": "46bc23310325f47f339109a4e84c40c6b20c229dde71dd1590d24f9c165c1de3",
+    "raw_reviewer_2_i_komang_setia_buana/LEMBAR_KERJA_REVIEWER_2_BATCH_E02_TIER1_50.csv": "63329e857285ac4f0f9569d9f0687050cb69d43bda2b868808759f093a01c4b1",
+    "raw_reviewer_2_i_komang_setia_buana/LEMBAR_KERJA_REVIEWER_2_BATCH_E03_TIER1_50.csv": "77aba746b22edbdffe88db082a9c6c8f02ad5137767fecb964658946b14314cd",
+    "raw_reviewer_2_i_komang_setia_buana/LEMBAR_KERJA_REVIEWER_2_BATCH_E04_TIER1_62.csv": "d52871dcde226029bcebe4471cc334e6108a3cf70610c9439d167aa71de33755",
+    "raw_reviewer_2_i_komang_setia_buana/LEMBAR_KERJA_REVIEWER_2_BATCH_E05_PILOT_24.csv": "da476e5003dfd857536533fbae70c7df71a2b3c7d58a666505baad63139cc4c9",
+    "raw_reviewer_2_i_komang_setia_buana/LEMBAR_KERJA_REVIEWER_2_BATCH_E06_ARXIV_50.csv": "c43e092e5f4554d0064c5e1f352c6a188f289df6f9b63bf400aade8e5ed9604f",
+    "raw_reviewer_2_i_komang_setia_buana/LEMBAR_KERJA_REVIEWER_2_BATCH_E07_ARXIV_50.csv": "3f4d7832a808bd3cc3b26cc5fba74a184aa36c6044e6a7bdabb6a51a5b8ca12b",
+    "raw_reviewer_2_i_komang_setia_buana/LEMBAR_KERJA_REVIEWER_2_BATCH_E08_ARXIV_50.csv": "2945a0d6682e8b338959538e3eb94ef537b023538982d51d4572cdc036810ea4",
+    "raw_reviewer_2_i_komang_setia_buana/LEMBAR_KERJA_REVIEWER_2_BATCH_E09_ARXIV_56.csv": "14625da0549fe79cd3eb16a6b3ac552bb46b3b4a605669643edfb2c7de79a1c6"
+  },
+  "reviewer_metadata": [
+    {
+      "reviewer": 1,
+      "rows": 533,
+      "reports": 442,
+      "extractor_labels": {
+        "UNASSIGNED": 148,
+        "REVIEWER_1": 385
+      },
+      "verification_labels": {
+        "EXTRACTED": 533
+      },
+      "AI_draft_rationale_rows": 212,
+      "human_identity_not_assigned_rationale_rows": 212,
+      "maturity_categories": {
+        "CONTROLLED_BENCHMARK": 205,
+        "DEPLOYMENT_LIKE_EVALUATION": 19,
+        "PROOF_OF_CONCEPT": 217,
+        "RESEARCH_PROTOTYPE_SIMULATOR": 55,
+        "FORMAL_MODEL_ONLY": 6,
+        "CONCEPTUAL_ARCHITECTURE": 24,
+        "NE": 2,
+        "PRODUCTION_DEPLOYED": 5
+      }
+    },
+    {
+      "reviewer": 2,
+      "rows": 508,
+      "reports": 442,
+      "extractor_labels": {
+        "REVIEWER_2": 508
+      },
+      "verification_labels": {
+        "EXTRACTED": 508
+      },
+      "AI_draft_rationale_rows": 0,
+      "human_identity_not_assigned_rationale_rows": 0,
+      "maturity_categories": {
+        "CONTROLLED_BENCHMARK": 364,
+        "DEPLOYMENT_LIKE_EVALUATION": 34,
+        "PROOF_OF_CONCEPT": 51,
+        "FORMAL_MODEL_ONLY": 4,
+        "RESEARCH_PROTOTYPE_SIMULATOR": 26,
+        "CONCEPTUAL_ARCHITECTURE": 28,
+        "PRODUCTION_DEPLOYED": 1
+      }
+    }
+  ],
+  "canonical_ID_sets_match": true,
+  "all_report_hashes_match_between_reviewers": true,
+  "claim_count_agreement": {
+    "N": 442,
+    "Agree": 349,
+    "Po_percent": 78.95927601809954,
+    "Kappa": 0.2751926366088902,
+    "AC1": 0.7540709231314586,
+    "Categories": 3
+  },
+  "multiplicity_cells": [
+    {
+      "R1_count": "1",
+      "R2_count": "1",
+      "Reports": 319
+    },
+    {
+      "R1_count": "1",
+      "R2_count": "2",
+      "Reports": 34
+    },
+    {
+      "R1_count": "2",
+      "R2_count": "1",
+      "Reports": 58
+    },
+    {
+      "R1_count": "2",
+      "R2_count": "2",
+      "Reports": 29
+    },
+    {
+      "R1_count": "3",
+      "R2_count": "2",
+      "Reports": 1
+    },
+    {
+      "R1_count": "3",
+      "R2_count": "3",
+      "Reports": 1
+    }
+  ],
+  "paired_claims": 474,
+  "unmatched_R1": 59,
+  "unmatched_R2": 34,
+  "author_script_summary_reproduced": true,
+  "independent_method_dimension_matches": 45,
+  "author_aggregation_rank_unmapped_values": {
+    "maturity": {
+      "CONTROLLED_BENCHMARK": 569,
+      "DEPLOYMENT_LIKE_EVALUATION": 53,
+      "PROOF_OF_CONCEPT": 268,
+      "RESEARCH_PROTOTYPE_SIMULATOR": 81,
+      "FORMAL_MODEL_ONLY": 10,
+      "CONCEPTUAL_ARCHITECTURE": 52,
+      "NE": 2,
+      "PRODUCTION_DEPLOYED": 6
+    },
+    "formal": {},
+    "pqc": {}
+  },
+  "limits": [
+    "first-row and ordinal pairing do not independently establish semantic claim equivalence",
+    "similarity matching optimizes some evaluated attributes and cannot independently validate their reliability",
+    "author confirms Herman checked and approved supplied R1 worksheets before adjudication; legacy metadata remain and approval notes are being located",
+    "single-claim subset excludes all reports with different or multiple selections; no generalization without qualification",
+    "original author script does not regenerate supplied per-batch and alignment result files"
+  ]
+}

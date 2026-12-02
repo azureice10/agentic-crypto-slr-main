@@ -1,0 +1,106 @@
+{
+  "release": "3.6.3",
+  "observed_on": "2026-11-03",
+  "sources": [
+    {
+      "source_name": "Stage_1/01_Search_Corpus_dan_Dedup/Stage1_Screening_Worksheet_926.csv",
+      "sha256": "379f19eac2fa4f792f7c7368c1e7d11d757e496b7c45391f3275d87994645324",
+      "bytes": 2122420
+    },
+    {
+      "source_name": "Stage_1/Stage1_Screening_Adjudikasi_Admin_926_v1.1.xlsx",
+      "sha256": "303f78c33549b913fbe13d4f5c5eb21de519ec6b6ef094f9fcd6532078d050fc",
+      "bytes": 951049,
+      "current_observation_sha256": "9ff10e130c870e744f5b86ec4e3de0aa0d7b5d1f3598f3263d3b11279eb1d483",
+      "current_observation_bytes": 676961,
+      "current_observation_note": "File identity differs from the imported snapshot. R2 decision labels are unchanged; one previously valid date is stored as Excel serial 46311 (2026-10-16). Imported snapshot identity remains in sha256. The 104 user-confirmed corrections are applied to the normalized export and logged separately."
+    },
+    {
+      "source_name": "Stage_2/Formulir_Ekstraksi_Data_Stage2_610_v1.2_READY.xlsx",
+      "sha256": "e14bec53871e5b7910dcc7b7739d5e72a34f57f9fc26a1c4c87d85e7d07a9248",
+      "bytes": 1219304
+    },
+    {
+      "source_name": "scripts/arxiv_slr_supplementary_pipeline.py",
+      "sha256": "7e8eb84ce6ed1a89ea652b079bea72b73d5e69dc4a086d634aa86faf03656241",
+      "bytes": 57743
+    },
+    {
+      "source_name": "Stage_1/01_Search_Corpus_dan_Dedup/export_ARXIV_ALL_RAW.csv",
+      "sha256": "e58f5de0eb711011199e7b38b8200bc27e251e5f304ba1199fba9332fab247cf",
+      "bytes": 7489802
+    },
+    {
+      "source_name": "Stage_1/01_Search_Corpus_dan_Dedup/ARXIV_S1_S2_S3_FILTERED_DEDUP.csv",
+      "sha256": "8ba9feeb852347782e1ed721bc12abe52ff0706e273fbdf1d22d9b5588988f7d",
+      "bytes": 1072327
+    },
+    {
+      "source_name": "author_query_register_note.txt",
+      "sha256": "0b5bcab8bffddcfc329e701adde58010eecf727b582e98e350a8f992598abf6d",
+      "bytes": 13778
+    }
+  ],
+  "normalized_exports": [
+    {
+      "path": "screening/arxiv_gate_pass_register.csv",
+      "sha256": "d9f1484829ceac1529cce3cd592999126cc11b8fe3c954af4f34a1398236a648",
+      "rows": 529,
+      "sha256_eol_normalization": "LF"
+    },
+    {
+      "path": "screening/arxiv_query_occurrences.csv",
+      "sha256": "ba9146974262b7fb5cccf061dbc1fb1cdb244050469ca3a46915fe78a3e82efc",
+      "rows": 4142,
+      "sha256_eol_normalization": "LF"
+    },
+    {
+      "path": "screening/stage1_register.csv",
+      "sha256": "3f0e1103a4f05faecfd660e24a6395796c0f41f8b01bfd112218b0ba9068d13e",
+      "rows": 926,
+      "transformation": "104 R2_Decision_Date values corrected to 2026-10-16 by user confirmation; original values retained in protocol/screening_date_corrections.csv.",
+      "sha256_eol_normalization": "LF"
+    },
+    {
+      "path": "screening/stage2_adjudication_log.csv",
+      "sha256": "6075fbc930b03ec5d9897a03249446efb14ff15c1582ee7fb43ad868c70a0d3a",
+      "rows": 183,
+      "sha256_eol_normalization": "LF"
+    },
+    {
+      "path": "screening/stage2_family_links.csv",
+      "sha256": "7a6240356da0bcf8d87ea7479491c8844c0d01d3d65ef962af075cf6db48b352",
+      "rows": 2,
+      "sha256_eol_normalization": "LF"
+    },
+    {
+      "path": "screening/stage2_fulltext_reviews.csv",
+      "sha256": "c35682f48bd49abb89e232e1206a3d00fc4e051c148847f66844468e5b67378d",
+      "rows": 1220,
+      "sha256_eol_normalization": "LF"
+    },
+    {
+      "path": "screening/stage2_register.csv",
+      "sha256": "6183b889d1d6a0465b103f4df0add69d5545fb8a886f9b7e86db0da483564de2",
+      "rows": 610,
+      "sha256_eol_normalization": "LF"
+    },
+    {
+      "path": "screening/stage2_rigor_reviews.csv",
+      "sha256": "0100966a953f9398851f01036928ce0dd2d457c490dc761195883f2941e95b3e",
+      "rows": 694,
+      "sha256_eol_normalization": "LF"
+    }
+  ],
+  "note": "Original workbooks and the five canonical Stage 3 CSVs were not modified. The normalized Stage 1 export incorporates 104 explicitly confirmed date corrections; original values and the confirmation basis are retained in the correction ledger. XLSX formula caches are not treated as freshly recalculated QA.",
+  "editorial_corrections": [
+    {
+      "path": "protocol/screening_date_corrections.csv",
+      "sha256": "483210cb9900bbfb6c82b8f9180c04867e189be77934df10973a00573268b54b",
+      "rows": 104,
+      "confirmed_on": "2026-11-03",
+      "basis": "Explicit user confirmation of 2026-10-16",
+      "sha256_eol_normalization": "LF"
+    }
+  ]
+}
